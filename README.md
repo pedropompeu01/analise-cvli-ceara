@@ -10,6 +10,21 @@ Análise estatística descritiva dos **Crimes Violentos Letais Intencionais (CVL
 
 Os indicadores de CVLI reúnem as ocorrências de **homicídio doloso, feminicídio, lesão corporal seguida de morte e roubo seguido de morte (latrocínio)**. A análise desses dados é base para formular e avaliar políticas públicas de segurança.
 
+### 💡 Por que usar Python?
+
+A planilha da SSPDS/CE tem quase **60 mil linhas**. Analisar esse volume direto no Excel dá muito trabalho: é preciso montar filtros, tabelas dinâmicas e gráficos um por um, e refazer tudo sempre que os dados mudam.
+
+Este projeto foi criado para **facilitar a análise da planilha do Excel**. Com um único comando, o script em Python:
+
+- **lê a planilha inteira automaticamente**, sem precisar abrir o Excel;
+- **faz as contagens e os percentuais** por ano, município, meio empregado e gênero;
+- **gera os gráficos prontos**, já formatados e salvos como imagem;
+- **pode ser repetido a qualquer momento**: se sair uma planilha atualizada, é só substituir o arquivo e rodar de novo.
+
+Assim, um trabalho que levaria horas de cliques no Excel é feito em poucos segundos, sempre do mesmo jeito e sem erros manuais.
+
+### O que o script faz
+
 O script lê a planilha, trata as datas e gera quatro gráficos:
 
 | Gráfico | O que mostra |
